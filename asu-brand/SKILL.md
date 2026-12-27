@@ -1,6 +1,6 @@
 ---
 name: asu-brand
-description: "Apply the Asu Capital Partners (ACP) and AG1 brand to any deck, document, chart, LP report, page or file: logo, names, Lora and Google Sans, colours and the chart template."
+description: "Apply the Asu Capital Partners (ACP) and AG1 brand to any deck, document, chart, LP report, page or file: logo, names, Geist Serif and Geist Sans, colours and the chart template."
 ---
 
 # Asu Capital Partners and AG1 brand
@@ -16,11 +16,11 @@ Files in this skill:
 2. Take the logo from `assets/logos/`. Never redraw, trace or approximate the logo. If you cannot place an image, write "Asu Capital Partners" in text.
 3. Apply the rules below.
 4. Build the output:
-   - Deck or slides: titles in Lora, body in Google Sans, white ground.
-   - Document or report: titles in Lora, body in Google Sans (Noto Sans JP or Noto Sans SC for Japanese and Chinese), white ground.
+   - Deck or slides: titles in Geist Serif, body in Geist Sans, white ground.
+   - Document or report: titles in Geist Serif, body in Geist Sans (Noto Sans JP or Noto Sans SC for Japanese and Chinese), white ground.
    - Chart: follow the chart template below.
    - Web page: use the colour and type values below.
-5. Check the result against the final check. Render it and look at it before you deliver it.
+5. Render the result once and look at it. Check the names, the logo version and clear space, the fonts, the colours and the chart colour order against the rules below. Fix what is wrong, then deliver it.
 
 ## Brand
 
@@ -72,9 +72,9 @@ Rules:
 
 ## AG1 mark
 
-- AG1 has no logo file. Set "AG1" in Lora Medium (500), letter-spacing -0.03em.
+- AG1 has no logo file. Set "AG1" in Geist Serif 400, letter-spacing -0.03em.
 - Ink #1A1A1A on light grounds, white on dark grounds.
-- Endorse in Lora: "by Asu Capital Partners".
+- Endorse in Geist Serif: "by Asu Capital Partners".
 - Do not add a dot, a box, a seal, a colour or a second typeface. Do not use Helvetica for AG1.
 
 ## Partnerships
@@ -88,14 +88,15 @@ Rules:
 
 | Use | English | 日本語 | 中文 |
 |---|---|---|---|
-| Titles, names, quotes | Lora | Zen Old Mincho | Noto Serif SC |
-| Body, tables, charts, UI | Google Sans | Noto Sans JP | Noto Sans SC |
+| Titles, names, quotes | Geist Serif | Zen Old Mincho | Noto Serif SC |
+| Body, tables, charts, UI | Geist Sans | Noto Sans JP | Noto Sans SC |
 
-- All are free on Google Fonts. Fallbacks: Lora to Georgia; Google Sans to Arial or system-ui.
-- Weights 400 and 500. Poster titles may use 600.
-- ACP display: Lora 400, +0.03em. ACP section titles: Lora 500, +0.02em.
-- AG1 display: Lora 500, -0.03em. AG1 section titles: Lora 500, -0.015em.
-- Italic for one line per page only (a tagline or a pull quote).
+- Get the Geist fonts from the `geist` npm package. The other fonts are free on Google Fonts. Fallbacks: Geist Serif to Georgia; Geist Sans to Arial or system-ui.
+- Geist Serif has one weight (400) and no italic. Never fake a bold or an italic.
+- Geist Sans uses 400 and 500. Use 600 only for a single large number in place of a chart.
+- The asu.vc website keeps Lora. Do not change it.
+- ACP display: Geist Serif 400, +0.03em. ACP section titles: Geist Serif 400, +0.02em.
+- AG1 display: Geist Serif 400, -0.03em. AG1 section titles: Geist Serif 400, -0.015em.
 - Sentence case for titles and buttons. Japanese and Chinese body: line height 1.75.
 - Never mix a serif body and a sans body on one page.
 
@@ -130,14 +131,14 @@ Gradient (from the logo): Sky #58A2F8, Royal #2A58EF, Violet #6C3F92, Red #E5352
 ## Chart template
 
 Anatomy:
-- Title: Lora 500, 22px. Write the finding ("Deal flow doubled in a year"), not the topic.
-- Subtitle: Google Sans 13px, #5F5A55. Give the measure, the unit and the period.
-- Plot: Google Sans 12px, tabular figures, axis text #5F5A55. Horizontal hairline grid only (#1A1A1A at 8%). No vertical grid, no chart border, no 3D, no pie charts.
+- Title: Geist Serif 400, 22px. Write the finding ("Deal flow doubled in a year"), not the topic.
+- Subtitle: Geist Sans 13px, #5F5A55. Give the measure, the unit and the period.
+- Plot: Geist Sans 12px, tabular figures, axis text #5F5A55. Horizontal hairline grid only (#1A1A1A at 8%). No vertical grid, no chart border, no 3D, no pie charts.
 - Lines 2px with a 9px end dot (2px white ring). Bars at most 24px thick, 4px rounded data end, square at the baseline. 2px white gap between touching bars or stacked segments.
 - Labels: the last value or the one value that matters. Never a number on every point. A legend for two or more series; none for one series.
 - Footer: "Source: ..." on the left, `acp-logo-slate.svg` on the right. Logo width is about 9% of the chart width: 64px minimum, 96px maximum.
 - One y-axis only. Two units make two charts.
-- If the point is one number, show the number (Google Sans 600) with a dated comparison. Do not make a chart.
+- If the point is one number, show the number (Geist Sans 600) with a dated comparison. Do not make a chart.
 
 Categorical colours, in this fixed order. Never skip a colour.
 
@@ -158,11 +159,3 @@ Categorical colours, in this fixed order. Never skip a colour.
 - Plus and minus: Royal #2A58EF for up, Sun #E5352A for down, #ECE8E2 for zero.
 - This order passes colour-blind separation and 3:1 contrast on white and #FDF8F4.
 - In HTML charts, add a hover tooltip and a data table.
-
-## Final check
-
-- Names written as in the table.
-- Logo from `assets/logos/`, correct version for the ground, clear space kept.
-- Lora for titles, Google Sans (or Noto Sans) for body.
-- Colours from the tables only. No gradient in documents or on web pages.
-- Charts follow the template and the colour order.
